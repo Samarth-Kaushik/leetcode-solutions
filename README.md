@@ -58,8 +58,8 @@ This repository contains my personal solutions to LeetCode problems, organized b
 <!-- TOPICS_START -->
 | # | Topic | Problems Solved |
 |---|-------|-----------------|
-| 01 | [Arrays Hashing](./Arrays-Hashing/) | 9 |
-| 02 | [Two Pointers](./Two-Pointers/) | 1 |
+| 01 | [Arrays Hashing](./Arrays-Hashing/) | 8 |
+| 02 | [Two Pointers](./Two-Pointers/) | 2 |
 | 03 | [Sliding Window](./Sliding-Window/) | 0 |
 | 04 | [Stack](./Stack/) | 1 |
 | 05 | [Binary Search](./Binary-Search/) | 0 |
@@ -152,18 +152,18 @@ LEETCODE_USERNAME=your_username python scripts/update_stats.py
 <!-- INDEX_START -->
 | # | Problem | Difficulty | Topics | Solution |
 |---|---------|------------|--------|----------|
-| 0150 | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | 🟡 Medium | Array, Math | [✔️](./Arrays-Hashing/0150-evaluate-reverse-polish-notation/) |
 | 0200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | 🟡 Medium | Array, Depth First Search | [✔️](./Arrays-Hashing/0200-number-of-islands/) |
 | 0207 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | 🟡 Medium | Depth First Search, Breadth First Search | [✔️](./Graphs/0207-course-schedule/) |
+| 0392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | 🟢 Easy | Two Pointers, String | [✔️](./Two-Pointers/0392-is-subsequence/) |
 | 0990 | [Satisfiability of Equality Equations](https://leetcode.com/problems/satisfiability-of-equality-equations/) | 🟡 Medium | Array, String | [✔️](./Arrays-Hashing/0990-satisfiability-of-equality-equations/) |
 | 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | 🟡 Medium | Math, Binary Search | [✔️](./Math-Geometry/1201-ugly-number-iii/) |
 | 1202 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | 🟡 Medium | Array, Hash Table | [✔️](./Arrays-Hashing/1202-smallest-string-with-swaps/) |
 | 1203 | [Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | 🔴 Hard | Depth First Search, Breadth First Search | [✔️](./Graphs/1203-sort-items-by-groups-respecting-dependencies/) |
-| 1352 | [Product of the Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) | 🟡 Medium | Array, Math | [✔️](./Arrays-Hashing/1352-product-of-the-last-k-numbers/) |
 | 1357 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | 🟡 Medium | Array, Hash Table | [✔️](./Arrays-Hashing/1357-apply-discount-every-n-orders/) |
 | 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | 🔴 Hard | Union Find, Graph | [✔️](./Graphs/2076-process-restricted-friend-requests/) |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | 🟡 Medium | String, Dynamic Programming | [✔️](./Dynamic-Programming/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) |
 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | 🟡 Medium | Array, Prefix Sum | [✔️](./Arrays-Hashing/2256-minimum-average-difference/) |
+| 2295 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | 🟡 Medium | Array, Hash Table | [✔️](./Arrays-Hashing/2295-replace-elements-in-an-array/) |
 | 2301 | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | 🔴 Hard | Array, Hash Table | [✔️](./Arrays-Hashing/2301-match-substring-after-replacement/) |
 | 2619 | [Array Prototype Last](https://leetcode.com/problems/array-prototype-last/) | 🟢 Easy | — | [✔️](./Other/2619-array-prototype-last/) |
 | 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | 🟢 Easy | Math, Simulation | [✔️](./Math-Geometry/3360-stone-removal-game/) |
