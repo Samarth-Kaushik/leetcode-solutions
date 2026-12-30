@@ -58,12 +58,12 @@ This repository contains my personal solutions to LeetCode problems, organized b
 <!-- TOPICS_START -->
 | # | Topic | Problems Solved |
 |---|-------|-----------------|
-| 01 | [Arrays Hashing](./Arrays-Hashing/) | 8 |
-| 02 | [Two Pointers](./Two-Pointers/) | 2 |
+| 01 | [Arrays Hashing](./Arrays-Hashing/) | 9 |
+| 02 | [Two Pointers](./Two-Pointers/) | 1 |
 | 03 | [Sliding Window](./Sliding-Window/) | 0 |
-| 04 | [Stack](./Stack/) | 1 |
+| 04 | [Stack](./Stack/) | 0 |
 | 05 | [Binary Search](./Binary-Search/) | 0 |
-| 06 | [Linked List](./Linked-List/) | 0 |
+| 06 | [Linked List](./Linked-List/) | 1 |
 | 07 | [Trees](./Trees/) | 0 |
 | 08 | [Tries](./Tries/) | 0 |
 | 09 | [Heap](./Heap/) | 0 |
@@ -152,22 +152,22 @@ LEETCODE_USERNAME=your_username python scripts/update_stats.py
 <!-- INDEX_START -->
 | # | Problem | Difficulty | Topics | Solution |
 |---|---------|------------|--------|----------|
+| 0006 | [Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | 🟡 Medium | String | [✔️](./Other/0006-zigzag-conversion/) |
+| 0024 | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/) | 🟡 Medium | Linked List, Recursion | [✔️](./Linked-List/0024-swap-nodes-in-pairs/) |
 | 0392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | 🟢 Easy | Two Pointers, String | [✔️](./Two-Pointers/0392-is-subsequence/) |
 | 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | 🟢 Easy | String | [✔️](./Other/1844-replace-all-digits-with-characters/) |
 | 1992 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | 🟡 Medium | Array, Depth First Search | [✔️](./Arrays-Hashing/1992-find-all-groups-of-farmland/) |
+| 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | 🟢 Easy | Array, Hash Table | [✔️](./Arrays-Hashing/2053-kth-distinct-string-in-an-array/) |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | 🟡 Medium | String, Dynamic Programming | [✔️](./Dynamic-Programming/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) |
 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | 🟡 Medium | Array, Prefix Sum | [✔️](./Arrays-Hashing/2256-minimum-average-difference/) |
 | 2295 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | 🟡 Medium | Array, Hash Table | [✔️](./Arrays-Hashing/2295-replace-elements-in-an-array/) |
 | 2301 | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | 🔴 Hard | Array, Hash Table | [✔️](./Arrays-Hashing/2301-match-substring-after-replacement/) |
 | 2619 | [Array Prototype Last](https://leetcode.com/problems/array-prototype-last/) | 🟢 Easy | — | [✔️](./Other/2619-array-prototype-last/) |
 | 3530 | [Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | 🔴 Hard | Array, Dynamic Programming | [✔️](./Arrays-Hashing/3530-maximum-profit-from-valid-topological-order-in-dag/) |
-| 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | 🟡 Medium | String, Stack | [✔️](./Stack/3561-resulting-string-after-adjacent-removals/) |
 | 3732 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | 🟡 Medium | Array, Math | [✔️](./Arrays-Hashing/3732-maximum-product-of-three-elements-after-one-replacement/) |
 | 3872 | [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | 🟡 Medium | Array, Enumeration | [✔️](./Arrays-Hashing/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) |
-| 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | 🟢 Easy | Two Pointers, String | [✔️](./Two-Pointers/3884-first-matching-character-from-both-ends/) |
 | 3894 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | 🟢 Easy | Math, String | [✔️](./Math-Geometry/3894-traffic-signal-color/) |
 | 3964 | [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | 🟡 Medium | Array, Prefix Sum | [✔️](./Arrays-Hashing/3964-minimum-lights-to-illuminate-a-road/) |
-| 4134 | [K-Step Array Simulation](https://leetcode.com/problems/k-step-array-simulation/) | 🟢 Easy | — | [✔️](./Other/4134-k-step-array-simulation/) |
 | 4135 | [Minimum Steps to Target Cell](https://leetcode.com/problems/minimum-steps-to-target-cell/) | 🟡 Medium | — | [✔️](./Other/4135-minimum-steps-to-target-cell/) |
 | 4139 | [Longest Subsequence With Prime Differences I](https://leetcode.com/problems/longest-subsequence-with-prime-differences-i/) | 🟢 Easy | — | [✔️](./Other/4139-longest-subsequence-with-prime-differences-i/) |
 | 4140 | [Count Pairs With Equal Digit Sum and Index Gap](https://leetcode.com/problems/count-pairs-with-equal-digit-sum-and-index-gap/) | 🟡 Medium | — | [✔️](./Other/4140-count-pairs-with-equal-digit-sum-and-index-gap/) |
