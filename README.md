@@ -59,7 +59,7 @@ This repository contains my personal solutions to LeetCode problems, organized b
 | # | Topic | Problems Solved |
 |---|-------|-----------------|
 | 01 | [Arrays Hashing](./Arrays-Hashing/) | 9 |
-| 02 | [Two Pointers](./Two-Pointers/) | 1 |
+| 02 | [Two Pointers](./Two-Pointers/) | 2 |
 | 03 | [Sliding Window](./Sliding-Window/) | 0 |
 | 04 | [Stack](./Stack/) | 0 |
 | 05 | [Binary Search](./Binary-Search/) | 0 |
@@ -68,12 +68,12 @@ This repository contains my personal solutions to LeetCode problems, organized b
 | 08 | [Tries](./Tries/) | 0 |
 | 09 | [Heap](./Heap/) | 0 |
 | 10 | [Backtracking](./Backtracking/) | 0 |
-| 11 | [Graphs](./Graphs/) | 0 |
-| 12 | [Dynamic Programming](./Dynamic-Programming/) | 1 |
+| 11 | [Graphs](./Graphs/) | 2 |
+| 12 | [Dynamic Programming](./Dynamic-Programming/) | 0 |
 | 13 | [Greedy](./Greedy/) | 0 |
 | 14 | [Bit Manipulation](./Bit-Manipulation/) | 0 |
 | 15 | [Math Geometry](./Math-Geometry/) | 1 |
-| 16 | [Other](./Other/) | 7 |
+| 16 | [Other](./Other/) | 5 |
 <!-- TOPICS_END -->
 
 ---
@@ -153,22 +153,22 @@ LEETCODE_USERNAME=your_username python scripts/update_stats.py
 | # | Problem | Difficulty | Topics | Solution |
 |---|---------|------------|--------|----------|
 | 0006 | [Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | 🟡 Medium | String | [✔️](./Other/0006-zigzag-conversion/) |
+| 0017 | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | 🟡 Medium | Hash Table, String | [✔️](./Arrays-Hashing/0017-letter-combinations-of-a-phone-number/) |
 | 0024 | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/) | 🟡 Medium | Linked List, Recursion | [✔️](./Linked-List/0024-swap-nodes-in-pairs/) |
+| 0028 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | 🟢 Easy | Two Pointers, String | [✔️](./Two-Pointers/0028-find-the-index-of-the-first-occurrence-in-a-string/) |
 | 0392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | 🟢 Easy | Two Pointers, String | [✔️](./Two-Pointers/0392-is-subsequence/) |
+| 0684 | [Redundant Connection](https://leetcode.com/problems/redundant-connection/) | 🟡 Medium | Depth First Search, Breadth First Search | [✔️](./Graphs/0684-redundant-connection/) |
+| 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | 🟢 Easy | Graph | [✔️](./Graphs/1791-find-center-of-star-graph/) |
 | 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | 🟢 Easy | String | [✔️](./Other/1844-replace-all-digits-with-characters/) |
 | 1992 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | 🟡 Medium | Array, Depth First Search | [✔️](./Arrays-Hashing/1992-find-all-groups-of-farmland/) |
 | 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | 🟢 Easy | Array, Hash Table | [✔️](./Arrays-Hashing/2053-kth-distinct-string-in-an-array/) |
-| 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | 🟡 Medium | String, Dynamic Programming | [✔️](./Dynamic-Programming/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) |
-| 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | 🟡 Medium | Array, Prefix Sum | [✔️](./Arrays-Hashing/2256-minimum-average-difference/) |
 | 2295 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | 🟡 Medium | Array, Hash Table | [✔️](./Arrays-Hashing/2295-replace-elements-in-an-array/) |
 | 2301 | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | 🔴 Hard | Array, Hash Table | [✔️](./Arrays-Hashing/2301-match-substring-after-replacement/) |
-| 2619 | [Array Prototype Last](https://leetcode.com/problems/array-prototype-last/) | 🟢 Easy | — | [✔️](./Other/2619-array-prototype-last/) |
 | 3530 | [Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | 🔴 Hard | Array, Dynamic Programming | [✔️](./Arrays-Hashing/3530-maximum-profit-from-valid-topological-order-in-dag/) |
 | 3732 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | 🟡 Medium | Array, Math | [✔️](./Arrays-Hashing/3732-maximum-product-of-three-elements-after-one-replacement/) |
 | 3872 | [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | 🟡 Medium | Array, Enumeration | [✔️](./Arrays-Hashing/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) |
 | 3894 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | 🟢 Easy | Math, String | [✔️](./Math-Geometry/3894-traffic-signal-color/) |
 | 3964 | [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | 🟡 Medium | Array, Prefix Sum | [✔️](./Arrays-Hashing/3964-minimum-lights-to-illuminate-a-road/) |
-| 4135 | [Minimum Steps to Target Cell](https://leetcode.com/problems/minimum-steps-to-target-cell/) | 🟡 Medium | — | [✔️](./Other/4135-minimum-steps-to-target-cell/) |
 | 4139 | [Longest Subsequence With Prime Differences I](https://leetcode.com/problems/longest-subsequence-with-prime-differences-i/) | 🟢 Easy | — | [✔️](./Other/4139-longest-subsequence-with-prime-differences-i/) |
 | 4140 | [Count Pairs With Equal Digit Sum and Index Gap](https://leetcode.com/problems/count-pairs-with-equal-digit-sum-and-index-gap/) | 🟡 Medium | — | [✔️](./Other/4140-count-pairs-with-equal-digit-sum-and-index-gap/) |
 | 4141 | [Longest Subsequence With Prime Differences II](https://leetcode.com/problems/longest-subsequence-with-prime-differences-ii/) | 🟡 Medium | — | [✔️](./Other/4141-longest-subsequence-with-prime-differences-ii/) |
